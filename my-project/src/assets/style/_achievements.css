@@ -1,0 +1,21 @@
+.achievements {
+    padding: 60px 0;
+    margin: 50px 0;
+    background-color: #F5F7FA;
+}
+.achievemets__content-header {
+    p {
+        color: #18191F;
+    }
+}
+/* .achievemets__content-group {
+    display: grid;
+    grid-template-columns: repeat(2,270px);
+    row-gap: 40px;
+    column-gap: 24px;
+} */
+.achievemets__item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
